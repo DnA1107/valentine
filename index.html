@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💜 My Valentine 💜</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background-color: #ffd6e8; /* hellrosa */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            color: #7b2cbf; /* lila */
+        }
+
+        .card {
+            background: rgba(255,255,255,0.6);
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            max-width: 90%;
+        }
+
+        h1 {
+            font-size: 1.8rem;
+            margin-bottom: 25px;
+        }
+
+        button {
+            font-size: 1.1rem;
+            padding: 12px 25px;
+            margin: 10px;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+        }
+
+        .yes {
+            background-color: #9d4edd;
+            color: white;
+        }
+
+        .no {
+            background-color: #e0aaff;
+            color: #4a148c;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>💜 Willst du mein Valentine sein? 💜</h1>
+    <button class="yes" onclick="sayYes()">Ja</button>
+    <button class="no" onclick="sayNo()">Nein</button>
+</div>
+
+<script>
+    function sayYes() {
+        alert("💖 Yaaay! Ich liebe dich! 💖");
+    }
+
+    function sayNo() {
+        alert("😢 Oh nein... aber ich mag dich trotzdem!");
+    }
+</script>
+
+</body>
+</html>
